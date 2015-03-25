@@ -4,7 +4,6 @@
 <p><img src='http://charlie-soft.com/Structure%20from%20motion/degrad.png' alt='Structure from motion' align='right' />
 This project was started in 2011 during the "google summer of code", <a href='http://opencv.willowgarage.com/wiki/OpenCVandSFM'>in partnership with OpenCV</a>.<br>
 <br>
-<br>
 For more information, please use the <a href='ProjectPresentation.md'>Wiki</a> which try to present the different choices we make when building this API!<br>
 <br>
 Also you will use <a href='http://www.charlie-soft.com/Structure%20from%20motion/Doc/annotated.html'>the documentation of each classes</a> generated thanks to <a href='http://www.stack.nl/~dimitri/doxygen/index.html'>doxygen</a>.<br>
